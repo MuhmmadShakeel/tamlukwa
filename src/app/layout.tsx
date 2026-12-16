@@ -1,0 +1,4 @@
+import WhatsAppButton from '@/components/common/whatsapp-button';
+import type {Metadata} from 'next';import './globals.css';import 'aos/dist/aos.css';import Navbar from '@/components/common/navbar';import Footer from '@/components/common/footer';import ScrollToTop from '@/components/common/scroll-to-top';import Animations from '@/components/common/animations';import {brand} from '@/lib/constants';
+export const metadata:Metadata={title:{default:brand.name,template:`%s | ${brand.name}`},description:brand.description,icons:{icon:"/logos/brand.jpg"},robots:{index:false,follow:false}};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en" style={{'--brand':brand.color,'--accent':brand.accent} as React.CSSProperties}><body><a href="#main" className="skip-link">Skip to content</a><Navbar/><main id="main">{children}</main><Footer/><Animations/><ScrollToTop/><WhatsAppButton/></body></html>}

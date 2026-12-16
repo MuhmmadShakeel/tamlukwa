@@ -1,0 +1,2 @@
+import {Phone} from 'lucide-react';import {brand} from '@/lib/constants';
+export default function BookingSection(){return (<section id="booking" className="section brand-panel scroll-mt-24"><div className="shell text-center"><h2>Prefer a conversation?</h2><p className="mx-auto mt-6 max-w-xl">Call the published business number to discuss a suitable time. This demo does not reserve appointments.</p><div className="mt-8 flex justify-center"><a className="button" href={`tel:+${brand.phone}`}>Book a Call <Phone size={17}/></a></div></div></section>)}

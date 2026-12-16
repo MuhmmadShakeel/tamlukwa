@@ -1,0 +1,2 @@
+import {brand} from '@/lib/constants';import Photo from '@/components/common/photo';
+export default function ContactHero(){return (<section className="section soft"><div className="shell grid items-center gap-10 md:grid-cols-2"><div><h1>Your next chapter begins here</h1><p className="mt-7">Contact {brand.name} with your property requirements or choose a published social channel below.</p></div><Photo index={8} alt="Representative welcoming home interior" className="landscape" priority/></div></section>)}

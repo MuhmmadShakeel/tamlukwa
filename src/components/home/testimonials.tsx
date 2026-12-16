@@ -1,0 +1,2 @@
+
+export default function Testimonials(){return (<section className="section shell text-center"><h2 className="mx-auto max-w-3xl">A property decision should begin with what matters to you.</h2><p className="mx-auto mt-7 max-w-xl">Location. Budget. Purpose. Share the essentials first so the conversation can focus on your next step.</p><div className="mt-10 flex flex-wrap justify-center gap-4">{['Your preferred location','Your property requirements','Your next step'].map(t=><span className="pill" key={t}>{t}</span>)}</div></section>)}

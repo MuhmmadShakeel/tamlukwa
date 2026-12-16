@@ -1,0 +1,666 @@
+MASTER SOP: PROFESSIONAL NEXT.JS BUSINESS WEBSITE DEVELOPMENT
+1. PROJECT OBJECTIVE
+Build a premium, modern, professional, visually engaging, and fully responsive business website based on the actual company information, services, branding, and identity provided through the social media and website reference links.
+The website must look like a professionally designed production-ready website suitable for presenting to a client as a high-quality demo.
+Do not create a generic template. Research the actual business first and design the website around its real business model, industry, services, audience, and branding.
+The website must be frontend-only with ZERO backend development.
+2. BUSINESS REFERENCE LINKS
+Use the following links as the primary source of business information and brand identity.
+OFFICIAL WEBSITE:
+No official standalone website verified
+INSTAGRAM:
+Not verified
+FACEBOOK:
+Not verified
+LINKEDIN:
+Not verified
+OTHER REFERENCES:
+https://linktr.ee/am.abdulrahman95
+https://www.tiktok.com/@mx_xxl
+Research instructions
+Before writing any code:
+Open and inspect all accessible reference links.
+Identify the actual company name and business industry.
+Understand the company's products and services.
+Study its logo, brand identity, and visual presentation.
+Identify its brand colors and suitable supporting colors.
+Understand its target audience.
+Collect relevant company information, service descriptions, and contact details.
+Review its existing website or social media content for inspiration.
+Use the actual business information when writing website content.
+If a social media link is inaccessible, use the other available references. Never invent company facts, addresses, testimonials, certifications, or achievements.
+If some information is unavailable, write professional and relevant demo content without presenting invented claims as verified facts.
+3. TECHNOLOGY STACK
+Use the following technology stack:
+Next.js with App Router
+TypeScript
+Tailwind CSS
+Lucide React for icons
+AOS for scroll animations, if compatible with the existing project
+Next.js Image component for image optimization
+Technology rules
+Use the existing project configuration whenever possible.
+Use TypeScript for all components.
+Use Tailwind CSS as the primary styling solution.
+Write custom CSS only when required for custom animations, keyframes, or effects that Tailwind cannot handle cleanly.
+Avoid unnecessary external libraries.
+Do not install unverified, outdated, conflicting, or unnecessary dependencies.
+Inspect package.json before installing anything.
+Do not change the existing Next.js version without a valid technical reason.
+Keep the project lightweight and optimized.
+4. REQUIRED FOLDER STRUCTURE
+Follow this architecture throughout the project.
+Do not put the entire website inside one page.tsx file.
+project-root/
+│
+├── public/
+│   ├── images/
+│   │   ├── home/
+│   │   ├── about/
+│   │   ├── services/
+│   │   ├── contact/
+│   │   └── shared/
+│   │
+│   ├── icons/
+│   ├── logos/
+│   └── fonts/
+│
+├── src/
+│   │
+│   ├── app/
+│   │   ├── layout.tsx
+│   │   ├── globals.css
+│   │   ├── page.tsx
+│   │   │
+│   │   ├── about/
+│   │   │   └── page.tsx
+│   │   │
+│   │   ├── services/
+│   │   │   └── page.tsx
+│   │   │
+│   │   ├── contact/
+│   │   │   └── page.tsx
+│   │   │
+│   │   └── pages/
+│   │       ├── home.tsx
+│   │       ├── about.tsx
+│   │       ├── services.tsx
+│   │       └── contact.tsx
+│   │
+│   ├── components/
+│   │   │
+│   │   ├── common/
+│   │   │   ├── navbar.tsx
+│   │   │   ├── footer.tsx
+│   │   │   ├── button.tsx
+│   │   │   ├── section-heading.tsx
+│   │   │   └── scroll-to-top.tsx
+│   │   │
+│   │   ├── home/
+│   │   │   ├── hero.tsx
+│   │   │   ├── about-preview.tsx
+│   │   │   ├── services-preview.tsx
+│   │   │   ├── why-choose-us.tsx
+│   │   │   ├── featured-work.tsx
+│   │   │   ├── testimonials.tsx
+│   │   │   └── contact-cta.tsx
+│   │   │
+│   │   ├── about/
+│   │   │   ├── about-hero.tsx
+│   │   │   ├── company-story.tsx
+│   │   │   ├── mission-vision.tsx
+│   │   │   ├── values.tsx
+│   │   │   └── team.tsx
+│   │   │
+│   │   ├── services/
+│   │   │   ├── services-hero.tsx
+│   │   │   ├── services-overview.tsx
+│   │   │   ├── service-details.tsx
+│   │   │   ├── our-process.tsx
+│   │   │   ├── benefits.tsx
+│   │   │   └── services-cta.tsx
+│   │   │
+│   │   └── contact/
+│   │       ├── contact-hero.tsx
+│   │       ├── contact-information.tsx
+│   │       ├── contact-form.tsx
+│   │       └── booking-section.tsx
+│   │
+│   ├── lib/
+│   │   ├── constants.ts
+│   │   ├── utils.ts
+│   │   └── navigation.ts
+│   │
+│   ├── hooks/
+│   │   └── use-scroll.ts
+│   │
+│   └── types/
+│       └── index.ts
+│
+├── package.json
+├── tsconfig.json
+├── next.config.ts
+└── README.md
+Folder architecture rules
+Each website section must have its own independent TSX component.
+All Home components must be inside components/home/.
+All About components must be inside components/about/.
+All Services components must be inside components/services/.
+All Contact components must be inside components/contact/.
+Shared components must be inside components/common/.
+Keep page composition files inside app/pages/.
+Every composition file must import and render all its respective components.
+Keep actual route files inside app/.
+Use clean, consistent, readable file naming.
+Do not combine multiple sections into one component file.
+5. GLOBAL NAVBAR
+Create only ONE Navbar component.
+File: components/common/navbar.tsx
+The Navbar must be professional, modern, clean, and visually engaging.
+Navbar requirements
+Place the company logo at the beginning of the Navbar.
+Show the actual company name beside the logo when appropriate.
+Add these navigation links:
+Home
+About
+Services
+Contact
+Add a prominent Book a Call button.
+Make the navigation responsive.
+Implement a clean mobile hamburger menu.
+Add smooth hover effects.
+Highlight the active navigation item.
+Keep proper spacing and alignment.
+Make the Navbar sticky if it suits the design.
+Ensure mobile navigation opens and closes correctly.
+Strict Navbar rule
+There must be exactly ONE shared Navbar for the entire website.
+Never create separate Navbar components for different pages.
+6. GLOBAL FOOTER
+Create only ONE Footer component.
+File: components/common/footer.tsx
+The footer must look complete, premium, and professional.
+Include:
+Company logo
+Company name
+Short company description
+All main navigation links
+Home
+About
+Services
+Contact
+All relevant service names under the Services heading
+Social media links
+Email address, if available
+Phone number, if available
+Address, if available
+Book a Call link or button
+Copyright information
+Privacy Policy link only if an actual page or valid destination exists
+The Services column must contain the actual services provided by the company.
+Make all links functional and properly connected.
+Strict Footer rule
+There must be exactly ONE shared Footer component for the entire website.
+Import Navbar and Footer globally through app/layout.tsx.
+Never import them separately into individual pages.
+7. HOME PAGE: EXACTLY 7 SECTIONS
+Create exactly seven main sections on the Home page.
+Section 1: Hero
+File: components/home/hero.tsx
+Requirements:
+Create a premium, visually attractive hero section.
+Place the main heading and primary content in the center.
+Use a strong, meaningful business-related headline.
+Add a clear supporting description.
+Add relevant CTA buttons.
+Use an attractive background or visual treatment.
+Add smooth, lightweight entrance animations.
+Make the heading visually prominent.
+Use the actual company name or brand identity where appropriate.
+The hero section must be centered, balanced, and professionally designed.
+Section 2: About Preview
+File: components/home/about-preview.tsx
+Introduce the company, its purpose, experience where verified, and business identity.
+Include an attractive image and a clear Learn More button linking to About.
+Section 3: Services Preview
+File: components/home/services-preview.tsx
+Display the actual services offered by the company.
+Requirements:
+Attractive service cards.
+Relevant icons or images.
+Clear service titles.
+Human-written descriptions.
+Individual Learn More buttons.
+Link to the Services page.
+Section 4: Why Choose Us
+File: components/home/why-choose-us.tsx
+Present the company's real strengths and value proposition.
+Use visually engaging cards, icons, and supporting content.
+Do not invent awards, statistics, or achievements.
+Section 5: Featured Work
+File: components/home/featured-work.tsx
+Showcase relevant work, projects, products, or business capabilities according to the actual industry.
+Use professional images and an attractive layout.
+Do not invent client names or completed projects.
+Section 6: Testimonials
+File: components/home/testimonials.tsx
+Create a premium testimonial layout.
+Use verified testimonials only.
+If actual testimonials are unavailable, use a neutral customer-experience or client-benefits section instead of fabricated customer reviews.
+Section 7: Contact CTA
+File: components/home/contact-cta.tsx
+Create a strong final conversion section.
+Include:
+Engaging headline.
+Clear supporting description.
+Book a Call button.
+Contact Us button.
+Both buttons must link to the correct destination.
+8. ABOUT PAGE: EXACTLY 5 SECTIONS
+Create five independent sections.
+About Hero
+Company identity.
+Professional headline.
+Relevant visual.
+Company Story
+Background.
+Company journey.
+Actual business information.
+Mission and Vision
+Company mission.
+Company vision.
+Clear presentation.
+Company Values
+Main business values.
+Professional cards.
+Relevant icons.
+Team
+Team information where available.
+Professional team layout.
+Never invent real employee identities.
+9. SERVICES PAGE: EXACTLY 6 SECTIONS
+Create six independent sections.
+Services Hero
+Clear headline.
+Professional description.
+Attractive visual.
+Services Overview
+Display the complete list of actual services.
+Service Details
+Explain the individual services.
+Include relevant imagery and benefits.
+Our Process
+Explain how the company works.
+Present the process in clear steps.
+Benefits
+Explain the value of working with the company.
+Use professional cards and icons.
+Services CTA
+Strong conversion section.
+Book a Call button.
+Contact Us button.
+The service names and descriptions must be based on the actual business references.
+10. CONTACT PAGE: EXACTLY 4 SECTIONS
+Create four independent sections.
+Contact Hero
+Clear contact headline.
+Short professional description.
+Contact Information
+Email.
+Phone.
+Address.
+Social links.
+Only use verified information.
+Contact Form
+Name field.
+Email field.
+Phone field.
+Service selection.
+Message field.
+Submit button.
+Book a Call
+Attractive booking CTA.
+Professional description.
+Book a Call button.
+Contact form requirements
+This is a frontend-only demo.
+Create a functional client-side form interface.
+Add basic client-side validation.
+Show an appropriate demo success state.
+Do not connect any API.
+Do not send or store form data.
+Clearly treat the form submission as a demo interaction.
+11. TYPOGRAPHY AND FONT FAMILY
+Typography must look professional, modern, clean, and readable.
+Rules:
+Use a professional sans-serif font family.
+Prefer Inter, Geist, or another appropriate clean font.
+Use consistent heading sizes.
+Maintain readable paragraph sizes.
+Use appropriate font weights.
+Keep consistent line heights.
+Do not use italic fonts.
+Do not use decorative or overly stylish fonts.
+Avoid unnecessary uppercase text.
+Maintain professional typography on every screen size.
+12. BRAND COLORS AND VISUAL IDENTITY
+Study the actual company logo before choosing the design colors.
+Use the logo's color palette as the foundation of the website.
+Rules:
+Extract the primary brand color.
+Extract secondary brand colors.
+Identify suitable neutral colors.
+Use brand colors for buttons, links, highlights, and selected design elements.
+Use white as the primary background for most sections.
+Use selected brand-colored backgrounds for important sections.
+Keep some sections visually connected to the logo's identity.
+Use dark text on light backgrounds for readability.
+Maintain sufficient color contrast.
+Do not randomly introduce unrelated colors.
+Background rules
+Prefer solid white backgrounds for most sections.
+Use solid brand-colored backgrounds for selected sections.
+Do not use transparent backgrounds.
+Avoid excessive gradients.
+Avoid unnecessary glassmorphism.
+Keep cards clean and visually separated.
+Maintain consistent spacing throughout the website.
+13. HERO AND SECTION ANIMATIONS
+Animation must be smooth, lightweight, and professional.
+Home hero animation
+Create an attractive animated hero section using lightweight effects.
+Possible effects:
+Smooth fade-in.
+Slight upward movement.
+Subtle background movement.
+Gentle image reveal.
+Staggered entrance for headline, description, and CTA.
+Keep the main heading and content centered.
+Two animated Home sections
+Exactly two sections on the Home page must have additional visual animation beyond normal scroll reveals.
+Choose suitable sections based on the actual design.
+Examples:
+Animated service cards.
+Interactive featured work.
+Subtle moving decorative elements.
+Lightweight scroll-based visual transitions.
+Avoid unnecessary animation on every element simultaneously.
+AOS animation requirements
+Use AOS scroll animation for cards and suitable text elements.
+Apply different animation directions within the same section.
+Examples:
+First card: fade-up.
+Second card: fade-left.
+Third card: fade-right.
+Fourth card: zoom-in.
+Use different directions and controlled delays to create a natural visual experience.
+Apply appropriate animations to individual cards and selected text elements.
+Avoid applying animations to every single word or character.
+Keep the animation consistent and visually balanced.
+Performance requirements
+Avoid heavy animation libraries.
+Avoid continuous GPU-intensive animations.
+Avoid excessive blur and large animated shadows.
+Avoid unnecessary infinite animations.
+Use transform and opacity where possible.
+Respect prefers-reduced-motion.
+Ensure animations work on mobile.
+Prevent layout shifts.
+Initialize and clean up animation effects correctly.
+14. IMAGES AND VISUAL ASSETS
+Use approximately 10 relevant, high-quality images across the website.
+Requirements:
+Images must match the actual company's industry.
+Use professional and realistic imagery.
+Use suitable images for Home, About, and Services.
+Use the actual company logo where accessible.
+Avoid unrelated stock imagery.
+Avoid duplicate images wherever possible.
+Optimize image dimensions and file sizes.
+Use descriptive image alt text.
+Prefer locally stored images in public/images/.
+Use properly licensed or authorized image sources.
+Do not use broken or unreliable image URLs.
+Do not invent company photography or claim stock imagery depicts the actual company.
+Aim for approximately 10 unique visual assets, including relevant illustrations or photographs.
+15. BUTTONS AND INTERNAL NAVIGATION
+Every button must have a clear purpose.
+Create reusable buttons with consistent styling.
+Important rules:
+Every Learn More button must link to the relevant page or section.
+Every Contact Us button must open the Contact page.
+Every Book a Call button must navigate to the booking destination if a real one is available.
+If no booking link is provided, navigate to the Contact page.
+Social media icons must link to actual social profiles.
+Footer navigation must work.
+Navbar navigation must work.
+Never leave buttons with empty or placeholder links.
+Never create decorative buttons that do nothing.
+Use clear button labels such as:
+Explore Services
+Learn More
+View Our Work
+Contact Us
+Book a Call
+Get Started
+16. WEBSITE CONTENT AND COPYWRITING
+All website content must be professionally written.
+Rules:
+Use natural, human-sounding English.
+Keep descriptions clear and meaningful.
+Use actual company information.
+Avoid generic AI-style marketing language.
+Avoid repetitive content.
+Avoid unnecessary filler.
+Avoid keyword stuffing.
+Avoid exaggerated claims.
+Do not create meaningless headings.
+Do not use excessive punctuation or decorative symbols.
+Do not use asterisks, random symbols, or unnecessary quotation marks in normal website copy.
+Avoid decorative eyebrow text above every heading.
+Do not force an extra subtitle or paragraph below every heading.
+Add supporting descriptions only when they provide useful information.
+Every section should communicate a clear purpose.
+17. RESPONSIVE DESIGN
+The entire website must be fully responsive.
+Test and optimize:
+Small mobile devices.
+Standard mobile devices.
+Large mobile devices.
+Tablets.
+Small laptops.
+Standard desktops.
+Large desktop displays.
+Requirements:
+No horizontal scrolling.
+No overlapping elements.
+No broken layouts.
+Proper image scaling.
+Responsive typography.
+Responsive card grids.
+Appropriate section spacing.
+Functional mobile navigation.
+Correct button sizing.
+Consistent padding.
+Responsive footer columns.
+Use mobile-first Tailwind CSS breakpoints.
+Do not design only for desktop.
+18. GLOBAL LAYOUT
+Use app/layout.tsx as the main global layout.
+It must contain:
+HTML document structure.
+Global font configuration.
+Global CSS import.
+Shared Navbar.
+Main page content.
+Shared Footer.
+Conceptual structure:
+<html lang="en">
+  <body>
+    <Navbar />
+    <main>{children}</main>
+    <Footer />
+  </body>
+</html>
+Never repeat Navbar or Footer in individual pages.
+19. PAGE COMPOSITION
+Create the following page composition files.
+app/pages/home.tsx
+Import all seven Home components and render them in the correct order.
+app/pages/about.tsx
+Import all five About components and render them in the correct order.
+app/pages/services.tsx
+Import all six Services components and render them in the correct order.
+app/pages/contact.tsx
+Import all four Contact components and render them in the correct order.
+Actual route files must import these compositions.
+Routes:
+app/page.tsx → Home
+app/about/page.tsx → About
+app/services/page.tsx → Services
+app/contact/page.tsx → Contact
+Keep route files clean and minimal.
+20. SECURITY AND FRONTEND-ONLY REQUIREMENTS
+This project is strictly a frontend demo.
+Do not create:
+Backend services.
+Database connections.
+Authentication systems.
+API routes.
+Server actions for form submission.
+Payment processing.
+External data submission.
+Unnecessary third-party integrations.
+Security and code-quality requirements:
+Do not expose API keys or secrets.
+Do not add unnecessary dependencies.
+Do not execute untrusted external scripts.
+Do not insert untrusted HTML using dangerouslySetInnerHTML.
+Validate user input on the client side for demo purposes.
+Use safe external link attributes where appropriate.
+Keep dependencies compatible with the existing project.
+Avoid unnecessary permissions and scripts.
+21. SEO AND ACCESSIBILITY
+Implement professional frontend SEO.
+Include:
+Appropriate page titles.
+Meta descriptions.
+Semantic HTML.
+Logical heading hierarchy.
+Descriptive image alt text.
+Accessible navigation.
+Accessible buttons and form labels.
+Keyboard-friendly interactions.
+Visible focus states.
+Reduced-motion support.
+Use the actual company name and business information for metadata.
+22. DEVELOPMENT WORKFLOW
+Follow this exact workflow.
+PHASE 1: RESEARCH
+Inspect the existing project.
+Review all provided social links.
+Identify company information.
+Study the logo and brand colors.
+Understand the business and its services.
+Plan the website sections.
+PHASE 2: PROJECT SETUP
+Inspect package.json.
+Check Next.js and Tailwind configuration.
+Create the required folders.
+Prepare shared utilities and navigation constants.
+Configure typography.
+PHASE 3: GLOBAL COMPONENTS
+Build the shared Navbar.
+Build the shared Footer.
+Build reusable buttons.
+Build common section styles.
+PHASE 4: PAGE DEVELOPMENT
+Build all seven Home sections.
+Build all five About sections.
+Build all six Services sections.
+Build all four Contact sections.
+Keep every section in its own TSX file.
+PHASE 5: VISUAL DESIGN
+Apply brand colors.
+Add relevant images.
+Implement responsive layouts.
+Implement hero animation.
+Implement the two additional animated Home sections.
+Add AOS scroll animations.
+Ensure the design remains lightweight.
+PHASE 6: ROUTING
+Connect all four page compositions.
+Configure Next.js App Router.
+Connect all Navbar links.
+Connect all Footer links.
+Verify every CTA button.
+PHASE 7: TESTING
+Check every page.
+Check every internal link.
+Check every button.
+Check mobile navigation.
+Check the contact form demo interaction.
+Check responsive layouts.
+Check image loading.
+Check animation behavior.
+Check TypeScript errors.
+Check build errors.
+PHASE 8: FINAL OPTIMIZATION
+Remove unused imports.
+Remove unnecessary dependencies.
+Fix layout problems.
+Optimize images.
+Improve loading performance.
+Verify there are no duplicated global components.
+Run the production build.
+23. STRICT DESIGN RULES
+These instructions are mandatory.
+Build a premium business website, not a generic template.
+Follow the actual company's branding.
+Create exactly four main pages.
+Create exactly seven Home sections.
+Create exactly five About sections.
+Create exactly six Services sections.
+Create exactly four Contact sections.
+Create only one Navbar.
+Create only one Footer.
+Keep each section in its own TSX file.
+Use one composition file per page.
+Keep all pages fully responsive.
+Use professional, non-italic typography.
+Keep most section backgrounds white.
+Use brand colors in selected sections.
+Use approximately 10 relevant images.
+Make the Home hero animated and centered.
+Include exactly two additional animated Home sections.
+Use lightweight AOS animations on appropriate cards and text.
+Make every navigation link and CTA functional.
+Do not create backend functionality.
+Do not install unnecessary dependencies.
+Do not fabricate business information.
+Do not use random decorative symbols in website copy.
+Do not leave incomplete sections or placeholder content.
+24. FINAL DELIVERY REQUIREMENTS
+After finishing the development, provide:
+Complete updated folder structure.
+List of all created files.
+List of modified existing files.
+Summary of the four completed pages.
+Confirmation of all section counts.
+Confirmation of one global Navbar and Footer.
+Confirmation of social media links integration.
+Confirmation of image assets.
+Confirmation of responsive design.
+Confirmation of animation implementation.
+Confirmation that no backend was created.
+TypeScript validation results.
+Production build results.
+If errors occur, fix them before declaring the project complete.
+FINAL INSTRUCTION
+Work directly inside the existing project.
+Do not stop after creating the folder structure or writing a development plan.
+Research the business, implement the complete website, connect all components, apply the branding, add images and animations, and finish all four pages.
+Prioritize professional visual quality, business accuracy, responsiveness, performance, and clean code.
+The final result must be a polished, client-presentation-ready frontend demo website that looks modern, premium, attractive, and professionally developed.
+Follow this SOP throughout the complete project without switching to a monolithic architecture.
+

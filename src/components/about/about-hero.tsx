@@ -1,0 +1,2 @@
+import {brand} from '@/lib/constants';import Photo from '@/components/common/photo';
+export default function AboutHero(){return (<section className="section soft"><div className="shell grid items-center gap-12 md:grid-cols-2"><div><h1>Meet {brand.name}</h1><p className="mt-7">{brand.description}</p><p lang="ar" dir="rtl" className="mt-8 text-2xl">{brand.arabic}</p></div><Photo index={5} alt="Representative residential interior" className="landscape" priority/></div></section>)}

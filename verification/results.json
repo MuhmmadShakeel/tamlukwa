@@ -1,0 +1,21 @@
+{
+  "checks": 214,
+  "browserErrors": [],
+  "viewports": [
+    360,
+    390,
+    768,
+    1440,
+    1920
+  ],
+  "sectionCounts": {
+    "home": 7,
+    "about": 5,
+    "services": 6,
+    "contact": 4
+  },
+  "mobileMenu": "passed",
+  "form": "validation and local-only success passed",
+  "links": "all internal paths and anchors passed",
+  "reducedMotion": "passed"
+}

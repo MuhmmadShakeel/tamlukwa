@@ -1,0 +1,2 @@
+import {brand} from '@/lib/constants';import Button from '@/components/common/button';
+export default function ServicesCta(){return (<section className="section brand-panel"><div className="shell text-center"><h2>Ready to discuss your requirements?</h2><p className="mx-auto mt-5 max-w-xl">Start with a conversation about the service you need.</p><div className="mt-9 flex flex-wrap justify-center gap-4"><Button href="/contact/#booking">Book a Call</Button><Button href="/contact/" secondary>Contact Us</Button></div></div></section>)}
